@@ -132,7 +132,7 @@
     "katex": "^0.16.28",
     "lint-staged": "^16.1.6",
     "marked": "^12.0.2",
-    "oxc-transform": "^0.128.0",
+    "oxc-transform": "^0.134.0",
     "prettier": "^3.6.2",
     "rimraf": "^6.0.1",
     "superagent": "^10.2.2",
